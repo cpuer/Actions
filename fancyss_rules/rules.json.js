@@ -1,16 +1,16 @@
 {
   "gfwlist": {
     "name": "gfwlist.conf",
-    "date": "2026-12-19 07:04",
-    "md5": "b49a119bbf6d9d573c84ba9577b2f682",
-    "count": "4451"
+    "date": "2026-12-26 07:33",
+    "md5": "5a1e3fef0ff8718989a5808d5a70acf3",
+    "count": "4452"
   },
   "chnroute": {
     "name": "chnroute.txt",
-    "date": "2026-12-25 07:46",
-    "md5": "53934126270b2b3c3b4c09de99c69973",
-    "count": "3856",
-    "count_ip": "282261984",
+    "date": "2026-12-26 07:33",
+    "md5": "f3a2fce44f19621927c5660e3ad067cb",
+    "count": "3859",
+    "count_ip": "282335194",
     "source": "misakaio",
     "url": "https://github.com/misakaio/chnroutes2/blob/master/chnroutes.txt"
   },
