@@ -25,10 +25,10 @@
   },
   "chnroute3": {
     "name": "chnroute3.txt",
-    "date": "2026-12-30 08:57",
-    "md5": "f05c47b06f9b159efae849cb4f32a40f",
-    "count": "4298",
-    "count_ip": "285793642",
+    "date": "2026-12-31 08:39",
+    "md5": "ea940c524252f2a0dafac3f3bba75378",
+    "count": "4293",
+    "count_ip": "285795188",
     "source": "apnic",
     "url": "http://ftp.apnic.net/apnic/stats/apnic/delegated-apnic-latest"
   },
